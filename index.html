@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sapiens AI - Recomendação de Investimentos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sapiens AI</h1>
+        <p>Inovando sua Jornada Financeira</p>
+    </header>
+
+    <main class="container">
+        <h2>Seu Perfil de Investidor</h2>
+        <div class="perfil-form">
+            <label for="risco">Qual sua tolerância ao risco?</label>
+            <select id="risco">
+                <option value="baixo">Baixa (Conservador)</option>
+                <option value="medio">Média (Moderado)</option>
+                <option value="alto">Alta (Agressivo)</option>
+            </select>
+            
+            <label for="horizonte">Qual seu horizonte de tempo?</label>
+            <select id="horizonte">
+                <option value="curto">Curto Prazo (< 2 anos)</option>
+                <option value="longo">Longo Prazo (> 5 anos)</option>
+            </select>
+            
+            <button onclick="gerarRecomendacao()">Gerar Recomendação</button>
+        </div>
+
+        <div id="resultado" class="resultado">
+            <h3>Sua Sugestão de Portfólio:</h3>
+            <p id="recomendacaoTexto">Preencha seu perfil acima.</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2024 Sapiens AI - Protótipo</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+root {
+    --cor-principal: #007bff; /* Azul */
+    --cor-fundo: #f4f7f9;
+    --cor-card: #ffffff;
+    --cor-texto: #333;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: var(--cor-principal);
+    color: var(--cor-card);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    flex-grow: 1;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: var(--cor-card);
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Formulário de Perfil */
+.perfil-form label, .perfil-form select {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.perfil-form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.perfil-form button {
+    background-color: var(--cor-principal);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.perfil-form button:hover {
+    background-color: #0056b3;
+}
+
+/* Área de Resultado */
+.resultado {
+    margin-top: 30px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+}
+
+.resultado h3 {
+    color: var(--cor-principal);
+    border-bottom: 2px solid var(--cor-principal);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: auto;
+    font-size: 0.8em;
+}
